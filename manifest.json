@@ -1,6 +1,6 @@
 {
- "name": "헬스 기록장",
- "short_name": "헬스 기록장",
+ "name": "운동 기록",
+ "short_name": "운동 기록",
  "id": "./",
  "start_url": "./",
  "scope": "./",
